@@ -1,0 +1,12 @@
+{
+    "id": "yaml",
+    "version": "1.0.0",
+    "author": "tom",
+    "name": "YAML",
+    "dependencies": [],
+    "minCliVersion": "2.2.0",
+    "minPhpVersion": "8.2.0",
+    "operatingSystems": [],
+    "architectures": [],
+    "description": "Reads and writes YAML files, using the symfony\/yaml library (7.4 LTS)"
+}
